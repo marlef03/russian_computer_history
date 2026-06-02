@@ -40,9 +40,9 @@ function countStatistics() {
     for (let i = 0; i < localStorage.length; i++) {
         if (localStorage.key(i).startsWith('date')) count += 1;
     }
-    percent = Math.round((count / 11) * 100);
+    percent = Math.round((count / 16) * 100);
     document.getElementById('date_bar').style.width = percent + '%';
-    document.getElementById('date_text').textContent = `Прочитано уникальных дней: ${count} из 11`;
+    document.getElementById('date_text').textContent = `Прочитано уникальных дней: ${count} из 16`;
 
     totalPercent = 0;
     for (let i = 1; i <= 5; i++) {
